@@ -1,0 +1,5 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="16" fill="#3B82F6"/>
+  <path d="M32 48C32 44.6863 34.6863 42 38 42H90C93.3137 42 96 44.6863 96 48V88C96 91.3137 93.3137 94 90 94H38C34.6863 94 32 91.3137 32 88V48Z" fill="white" opacity="0.2"/>
+  <text x="64" y="72" font-size="32" font-weight="bold" fill="white" text-anchor="middle" dominant-baseline="middle">商</text>
+</svg>
